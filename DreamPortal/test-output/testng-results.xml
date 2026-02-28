@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Over spinner.. true]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-01T00:30:41 IST" name="Default suite" finished-at="2026-03-01T00:30:48 IST" duration-ms="7614">
+    <groups>
+    </groups>
+    <test started-at="2026-03-01T00:30:41 IST" name="Default test" finished-at="2026-03-01T00:30:48 IST" duration-ms="7614">
+      <class name="com.crm.DreamPortal.Test.CoreUITest">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:com.crm.DreamPortal.Test.CoreUITest@7561db12]" started-at="2026-03-01T00:30:41 IST" name="preCondition" finished-at="2026-03-01T00:30:44 IST" duration-ms="3621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method signature="testLoaderDisappears()[pri:1, instance:com.crm.DreamPortal.Test.CoreUITest@7561db12]" started-at="2026-03-01T00:30:44 IST" name="testLoaderDisappears" finished-at="2026-03-01T00:30:47 IST" duration-ms="3162" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Over spinner.. true]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testLoaderDisappears -->
+        <test-method signature="testMainContentAndButtonVisible()[pri:2, instance:com.crm.DreamPortal.Test.CoreUITest@7561db12]" started-at="2026-03-01T00:30:48 IST" name="testMainContentAndButtonVisible" finished-at="2026-03-01T00:30:48 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMainContentAndButtonVisible -->
+        <test-method signature="testMyDreamsOpens()[pri:3, instance:com.crm.DreamPortal.Test.CoreUITest@7561db12]" started-at="2026-03-01T00:30:48 IST" name="testMyDreamsOpens" finished-at="2026-03-01T00:30:48 IST" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMyDreamsOpens -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:com.crm.DreamPortal.Test.CoreUITest@7561db12]" started-at="2026-03-01T00:30:48 IST" name="postCondition" finished-at="2026-03-01T00:30:48 IST" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- com.crm.DreamPortal.Test.CoreUITest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
